@@ -1,0 +1,35 @@
+# Painel de edição (Pages CMS, https://app.pagescms.org).
+# Cada código é um arquivo em conteudo/. Salvar no painel publica no site em cerca de 1 minuto.
+content:
+  - name: constituicao
+    label: Constituição
+    type: file
+    path: conteudo/constituicao.md
+    fields:
+      - name: body
+        label: Texto
+        type: rich-text
+  - name: codigo-civil
+    label: Código Civil
+    type: file
+    path: conteudo/codigo-civil.md
+    fields:
+      - name: body
+        label: Texto
+        type: rich-text
+  - name: codigo-penal
+    label: Código Penal
+    type: file
+    path: conteudo/codigo-penal.md
+    fields:
+      - name: body
+        label: Texto
+        type: rich-text
+  - name: codigo-de-transito
+    label: Código de Trânsito
+    type: file
+    path: conteudo/codigo-de-transito.md
+    fields:
+      - name: body
+        label: Texto
+        type: rich-text

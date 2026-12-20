@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Constituição e códigos da Cidade Nexus</title>
+<meta name="description" content="Constituição, Código Civil, Código Penal e Código de Trânsito da Cidade Nexus, mantidos pelo Poder Judiciário Nexus.">
+<meta property="og:title" content="Constituição e códigos da Cidade Nexus">
+<meta property="og:description" content="Constituição, Código Civil, Código Penal e Código de Trânsito da Cidade Nexus.">
+<meta property="og:image" content="https://juridico.cidadenexus.com/brasao.png">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,500..800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&display=swap">
+<style>
+  :root {
+    --preto: #000;
+    --texto: #e7e5e1;
+    --apagado: #8f8c87;
+    --linha: #262626;
+    --vermelho: #fc0030;
+    --titulo: "Archivo", system-ui, sans-serif;
+    --corpo: "Literata", Georgia, serif;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--preto); color: var(--texto); color-scheme: dark; -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  body { margin: 0; font: 400 1.125rem/1.7 var(--corpo); }
+  :focus-visible { outline: 2px solid var(--vermelho); outline-offset: 3px; }
+
+  /* o brasao ao fundo, como nas paginas do PDF */
+  .marca-dagua {
+    position: fixed; top: 50%; left: 50%; z-index: -1;
+    width: min(80vmin, 720px); height: auto;
+    transform: translate(-50%, -50%); opacity: .05; pointer-events: none;
+  }
+
+  .topo { max-width: 40rem; margin: 0 auto; padding: 3.5rem 1.25rem 3rem; text-align: center; }
+  .topo img { width: 9rem; height: auto; }
+  .topo h1 {
+    margin: 1.25rem 0 .75rem;
+    font: 800 clamp(2rem, 6vw, 3.25rem)/1 var(--titulo); font-stretch: 62%;
+  }
+  .topo p { margin: 0; color: var(--apagado); font-size: 1rem; }
+
+  .pagina {
+    display: grid; grid-template-columns: 17rem minmax(0, 40rem);
+    gap: 3.5rem; justify-content: center; padding: 0 1.25rem 4rem;
+  }
+
+  .sumario {
+    position: sticky; top: 0; align-self: start; max-height: 100vh; overflow: auto;
+    padding: 1.5rem 0; font: 500 .875rem/1.35 var(--titulo);
+  }
+  .sumario summary { display: none; }
+  .sumario ol { margin: 0; padding: 0; list-style: none; }
+  .sumario a {
+    display: block; padding: .3rem 0 .3rem .75rem; border-left: 1px solid var(--linha);
+    color: var(--apagado); text-decoration: none;
+  }
+  .sumario a:hover { color: var(--texto); border-color: var(--texto); }
+  .sumario .n1 a { margin-top: 1.25rem; padding-left: 0; border: 0; color: var(--texto); font-size: 1rem; font-weight: 700; }
+  .sumario .n1:first-child a { margin-top: 0; }
+  .sumario .n3 a { padding-left: 1.5rem; }
+
+  #leis section + section { margin-top: 4rem; border-top: 1px solid var(--linha); }
+  #leis [id] { scroll-margin-top: 1.5rem; }
+  #leis h2 {
+    margin: 2rem 0 1.25rem;
+    font: 800 clamp(2.5rem, 8vw, 4.5rem)/.92 var(--titulo); font-stretch: 62%;
+  }
+  #leis h2 + p { color: var(--apagado); font-style: italic; }
+  #leis h3 { margin: 3rem 0 1rem; font: 700 1.3125rem/1.25 var(--titulo); font-stretch: 75%; letter-spacing: .01em; }
+  #leis h4 { margin: 2.5rem 0 .75rem; font: 600 1rem/1.3 var(--titulo); letter-spacing: .02em; }
+  #leis h5 { margin: 2rem 0 .75rem; font: 600 .9375rem/1.3 var(--titulo); letter-spacing: .02em; color: var(--apagado); }
+  #leis .rotulo { display: block; margin-bottom: .2rem; color: var(--apagado); font-size: .8125rem; font-stretch: 100%; letter-spacing: .04em; }
+  #leis p { margin: 0 0 .65em; }
+  #leis strong { font-weight: 600; }
+  #leis .estado { color: var(--apagado); }
+
+  a.art { color: inherit; text-decoration: none; }
+  a.art strong { font: 700 1rem var(--titulo); letter-spacing: .01em; }
+  a.art:hover strong { color: var(--vermelho); }
+  #leis p.alvo {
+    margin-left: calc(-.75rem - 3px); padding-left: .75rem;
+    border-left: 3px solid var(--vermelho);
+    background: linear-gradient(90deg, rgba(252, 0, 48, .14), transparent);
+  }
+
+  footer { padding: 2rem 1.25rem 3rem; border-top: 1px solid var(--linha); color: var(--apagado); font-size: .875rem; text-align: center; }
+
+  .aviso {
+    position: fixed; left: 50%; bottom: 1.5rem; padding: .6rem 1rem; border-radius: .25rem;
+    background: var(--texto); color: var(--preto); font: 600 .9375rem var(--titulo);
+    opacity: 0; transform: translate(-50%, .75rem); pointer-events: none;
+    transition: opacity .2s, transform .2s;
+  }
+  .aviso.ver { opacity: 1; transform: translate(-50%, 0); }
+  @media (prefers-reduced-motion: reduce) { .aviso { transition: none; } }
+
+  @media (max-width: 60rem) {
+    body { font-size: 1.0625rem; }
+    .pagina { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .sumario { position: static; max-height: none; padding: 0 0 1rem; border-bottom: 1px solid var(--linha); }
+    .sumario summary { display: list-item; padding: .75rem 0; font-size: 1rem; font-weight: 700; cursor: pointer; }
+    .sumario ol { padding-bottom: .5rem; }
+  }
+</style>
+</head>
+<body>
+<img class="marca-dagua" src="brasao.png" alt="">
+
+<header class="topo">
+  <img src="brasao.png" alt="Brasão do Poder Judiciário Nexus" width="1052" height="1037">
+  <h1>Constituição e códigos da Cidade Nexus</h1>
+  <p>Texto oficial do Poder Judiciário Nexus. Toque no número de um artigo para copiar o link dele.</p>
+</header>
+
+<div class="pagina">
+  <nav class="sumario" aria-label="Sumário">
+    <details><summary>Sumário</summary><ol id="indice"></ol></details>
+  </nav>
+  <main id="leis"><p class="estado">Carregando o texto…</p></main>
+</div>
+
+<footer>Texto mantido pelo Poder Judiciário da Cidade Nexus.</footer>
+<div class="aviso" role="status" aria-live="polite"></div>
+
+<script src="marked.js"></script>
+<script>
+  // Cada codigo e um arquivo em conteudo/, editado pelo painel do Pages CMS.
+  const DOCS = [
+    ['constituicao', 'Constituição'],
+    ['codigo-civil', 'Código Civil'],
+    ['codigo-penal', 'Código Penal'],
+    ['codigo-de-transito', 'Código de Trânsito'],
+  ];
+  const leis = document.getElementById('leis');
+  const indice = document.getElementById('indice');
+  const det = document.querySelector('.sumario details');
+  const largo = matchMedia('(min-width: 60.0625rem)');
+  const aviso = document.querySelector('.aviso');
+
+  const slug = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  // "TÍTULO II — DOS DIREITOS" vira "Título II — Dos direitos" no sumário
+  const frase = t => t.split(' — ').map((p, i) => i === 0 && /^(TÍTULO|CAPÍTULO|SEÇÃO)\s/.test(p)
+    ? p[0] + p.slice(1).replace(/^\S+/, w => w.toLowerCase())
+    : p[0] + p.slice(1).toLowerCase()).join(' — ');
+  const usados = new Set();
+  const unico = id => { let u = id, i = 2; while (usados.has(u)) u = `${id}-${i++}`; usados.add(u); return u; };
+  const item = (nivel, texto, id) => {
+    const li = document.createElement('li'), a = document.createElement('a');
+    li.className = 'n' + nivel; a.href = '#' + id; a.textContent = texto;
+    li.append(a); return li;
+  };
+  let tAviso;
+  const mostrar = msg => {
+    aviso.textContent = msg; aviso.classList.add('ver');
+    clearTimeout(tAviso); tAviso = setTimeout(() => aviso.classList.remove('ver'), 2200);
+  };
+  const marcar = () => {
+    document.querySelector('.alvo')?.classList.remove('alvo');
+    const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el) el.classList.add('alvo');
+    return el;
+  };
+
+  // "#" do arquivo vira h2 (o h1 e o titulo do site)
+  marked.use({ walkTokens(t) { if (t.type === 'heading') t.depth = Math.min(t.depth + 1, 6); } });
+
+  Promise.all(DOCS.map(([f]) => fetch(`conteudo/${f}.md`, { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error(f); return r.text(); })))
+    .then(textos => {
+      leis.textContent = '';
+      textos.forEach((md, i) => {
+        const [f, nome] = DOCS[i];
+        const sec = document.createElement('section');
+        sec.id = f;
+        sec.innerHTML = marked.parse(md.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, ''));  // ignora front matter, se o painel criar
+        leis.append(sec);
+        usados.add(f);
+        indice.append(item(1, nome, f));
+
+        sec.querySelectorAll('h3, h4, h5').forEach(h => {
+          const t = h.textContent.trim();
+          h.id = unico(`${f}-${slug(t)}`);
+          const [rot, nomeTit] = t.split(' — ');
+          if (nomeTit) {
+            const s = document.createElement('span');
+            s.className = 'rotulo'; s.textContent = rot;
+            h.textContent = nomeTit; h.prepend(s);
+          }
+          if (h.tagName !== 'H5') indice.append(item(h.tagName === 'H3' ? 2 : 3, frase(t), h.id));
+        });
+
+        // artigo = paragrafo que comeca com o numero em negrito ("Art. 5º" ou "32")
+        sec.querySelectorAll('p > strong:first-child').forEach(s => {
+          const p = s.parentNode, m = s.textContent.match(/^(?:Art\.?\s*)?(\d+(?:\.\d+)*)/);
+          if (!m || p.firstChild !== s) return;
+          p.id = unico(`${f}-art-${m[1].replace(/\./g, '')}`);
+          const a = document.createElement('a');
+          a.className = 'art'; a.href = '#' + p.id; a.title = 'Copiar o link deste artigo';
+          s.replaceWith(a); a.append(s);
+        });
+      });
+      const alvo = marcar();
+      if (alvo) document.fonts.ready.then(() => alvo.scrollIntoView());  // depois das fontes, que mudam a altura do texto
+    })
+    .catch(() => { leis.innerHTML = '<p class="estado">Não foi possível carregar o texto. Recarregue a página.</p>'; });
+
+  addEventListener('hashchange', marcar);
+  leis.addEventListener('click', e => {
+    const a = e.target.closest('a.art');
+    if (a) navigator.clipboard?.writeText(a.href).then(() => mostrar('Link do artigo copiado'), () => {});
+  });
+  det.open = largo.matches;
+  largo.addEventListener('change', () => { det.open = largo.matches; });
+  indice.addEventListener('click', e => { if (e.target.closest('a') && !largo.matches) det.open = false; });
+</script>
+</body>
+</html>
