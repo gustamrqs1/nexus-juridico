@@ -326,7 +326,7 @@ Fixação da pena 29 - O juiz, atendendo à culpabilidade, aos antecedentes, à 
 
 **Pena:** 10 meses de reclusão e 10 mil de multa. **Fiança:** 30 mil
 
-54 – Suborno, também conhecido como Corrupção ativa, nada mais é que oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício.
+**54** – Suborno, também conhecido como Corrupção ativa, nada mais é que oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício.
 
 **Parágrafo único** – Se em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional também é punível neste artigo.
 
@@ -374,7 +374,7 @@ Fixação da pena 29 - O juiz, atendendo à culpabilidade, aos antecedentes, à 
 
 **Pena:** 30 meses de reclusão e 30 mil de multa. **Fiança:** 90 mil
 
-60 – O homicídio doloso, ou seja, com a intenção de matar alguém, pode ser enquadrado nos seguintes casos:
+**60** – O homicídio doloso, ou seja, com a intenção de matar alguém, pode ser enquadrado nos seguintes casos:
 
 1\. - Mediante paga ou promessa de recompensa, ou por outro motivo torpe;
 
@@ -398,7 +398,7 @@ Fixação da pena 29 - O juiz, atendendo à culpabilidade, aos antecedentes, à 
 
 **Pena:** 50 meses de reclusão e 50 mil de multa. **Fiança:** não há
 
-62 – Tentativa de homicídio, ou seja, tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente.
+**62** – Tentativa de homicídio, ou seja, tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente.
 
 **Pena:** 45 meses de reclusão e 45 mil de multa. **Fiança:** não há
 
@@ -414,11 +414,11 @@ Fixação da pena 29 - O juiz, atendendo à culpabilidade, aos antecedentes, à 
 
 **Pena:** 45 meses de reclusão e 45 mil de multa. **Fiança:** não há
 
-65 – Desobedecer ordem legal de funcionário público.
+**65** – Desobedecer ordem legal de funcionário público.
 
 **Pena:** 15 meses de reclusão e 15 mil de multa. **Fiança:** 45 mil.
 
-66 – Realizar chamado falso para as organizações públicas a fim de atrapalhar o exercício da função dos Servidores públicos ou realizar emboscada aos mesmos.
+**66** – Realizar chamado falso para as organizações públicas a fim de atrapalhar o exercício da função dos Servidores públicos ou realizar emboscada aos mesmos.
 
 **Pena:** 15 meses de reclusão e 15 mil de multa. **Fiança:** 45 mil
 
@@ -526,7 +526,7 @@ Fixação da pena 29 - O juiz, atendendo à culpabilidade, aos antecedentes, à 
 
 70.3.1 - O réu, ao se recusar a comparecer após a terceira ordem de intimação, será considerado revel e presumido culpado. Nesse caso, será instaurado um processo de procuração judicial, com a devida comunicação à autoridade policial para a realização de diligências em todo o município de Nexus.
 
-71 – Portar, deter, adquirir, fornecer, receber, ter em depósito, transportar, ceder, ainda que gratuitamente, emprestar, remeter, empregar, manter sob guarda ou ocultar algema, ticket carimbado, ticket de corrida, acessório deste, de uso permitido, sem autorização e em desacordo com determinação legal ou regulamentar. O fato de não ser tipificada a posse ou o porte de tal tipo de material encoraja os delinquentes a utilizarem equipamentos de uso exclusivo para defesa policial e militar, a produzirem chaves mestras sem qualquer tipo de controle de órgão público responsável e a realizar furtos e assaltos com esse material.
+**71** – Portar, deter, adquirir, fornecer, receber, ter em depósito, transportar, ceder, ainda que gratuitamente, emprestar, remeter, empregar, manter sob guarda ou ocultar algema, ticket carimbado, ticket de corrida, acessório deste, de uso permitido, sem autorização e em desacordo com determinação legal ou regulamentar. O fato de não ser tipificada a posse ou o porte de tal tipo de material encoraja os delinquentes a utilizarem equipamentos de uso exclusivo para defesa policial e militar, a produzirem chaves mestras sem qualquer tipo de controle de órgão público responsável e a realizar furtos e assaltos com esse material.
 
 Quem, sem se encontrar autorizado, fora das condições legais ou em contrário das prescrições da autoridade competente, vender, ceder a qualquer título ou por qualquer meio distribuir, mediar uma transação ou, com intenção de transmitir a sua detenção, posse ou propriedade, adotar algum dos comportamentos previstos nesse artigo, envolvendo quaisquer equipamentos, meios militares e material de guerra, armas, engenhos, instrumentos, mecanismos, munições, substâncias ou produtos aí referidos.
 
@@ -564,7 +564,7 @@ Quem, sem se encontrar autorizado, fora das condições legais ou em contrário 
 
 **Fiança:** 600 mil.
 
-72 – Portar arma sem registro ou adquirida de forma ilegal.
+**72** – Portar arma sem registro ou adquirida de forma ilegal.
 
 72.1 - 1 pistola: **Pena:** 80 meses de reclusão e 80 mil de multa. **Fiança:** 240 mil.
 
